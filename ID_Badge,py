@@ -1,0 +1,26 @@
+"""
+ID Badge Generator
+Author Tusiime Jesse
+
+Description: This program will prompt the user for information and generate an ID Badge
+"""
+
+print("Please enter the following information:")
+print()
+
+first_name = input("First Name: ")
+last_name = input("Last Name: ")
+email_address = input("Email Address: ")
+phone_number = input("Phone Number: ")
+job_title = input("Job Title: ")
+ID = input("ID Number: ")
+
+print("----------------------------------------------")
+print(f"{last_name.upper()}, {first_name}")
+# print(last_name.upper() + "," + first_name)
+print(job_title.capitalize())
+print(f"ID {ID}")
+print()
+print(email_address.lower())
+print(phone_number)
+print("----------------------------------------------")
